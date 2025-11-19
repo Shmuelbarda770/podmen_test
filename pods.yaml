@@ -1,0 +1,31 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-simple
+spec:
+  containers:
+    - name: service1
+      image: localhost/service1
+      command: ["sh", "-c", "echo service1 running && sleep infinity"]
+    - name: service2
+      image: localhost/service2
+      command: ["sh", "-c", "echo service2 running && sleep infinity"]
+    - name: service3
+      image: localhost/service3
+      command: ["sh", "-c", "echo service3 running && sleep infinity"]
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-loop
+spec:
+  containers:
+    - name: service4
+      image: localhost/service4
+      command: ["sh", "-c", "echo service4 running && sleep infinity"]
+    - name: service5
+      image: localhost/service5
+      command: ["sh", "-c", "echo service5 running && sleep infinity"]
+    - name: service6
+      image: localhost/service6
+      command: ["sh", "-c", "echo service6 running && sleep infinity"]
